@@ -1,13 +1,32 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>User Card</title>
     <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
 </head>
 <body>
-    <h1>Hello from HTML</h1>
-    <script src="index.js"></script>
+
+    <div id="card">
+        <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdC8wQVZagQsB4cW16I5SNR5a-Ba7YFtVjVe6v5rYIjA&s=10"
+            alt="User Image"
+            id="userimage"
+        >
+
+        <div class="details">
+            <h2 id="username">Name: Durga Prasad</h2>
+            <h2 id="usergender">Gender: Male</h2>
+        </div>
+
+        <button onclick="toggleUser()">Toggle User</button>
+        <br><br>
+        <button onclick="randomUser()">Random User</button>
+
+    </div>
+
 </body>
 </html>
